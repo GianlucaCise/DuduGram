@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Next.js
+app/.next/
+app/out/
+
+# Environment (IMPORTANTE - non caricare mai su git!)
+.env
+.env.local
+.env*.local
+
+# Prisma
+app/prisma/migrations/
+
+# Docker volumes
+postgres_data/
+
+# OS
+.DS_Store
+Thumbs.db
